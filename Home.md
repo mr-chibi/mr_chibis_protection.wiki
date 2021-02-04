@@ -4,7 +4,7 @@
 <h2>What Unique Features does pack offer?</h2>
 <ul>
   <li>Protection from others</li>
-  <li>Gain more claim integers to each hour to expand base</li>
+  <li>Gain more claims to each hour to expand base</li>
 </ul>
 
 <h2>How it was written in:</h2>
