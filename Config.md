@@ -1,10 +1,11 @@
-## Datapack File: claim_protection/data/protection/functions/timer/config.mcfunction
+# Datapack File: 
+claim_protection/data/protection/functions/timer/config.mcfunction
 
-# Alert Player of claims being added:
+### Alert Player of claims being added:
 execute as @a at @s run tellraw @s [{"text": "[Claim Protection]: ", "color": "green"}, {"text": "Added 100 claims for playing a hour!", "color": "gold"}]
 
-# Add Claims
+### Add Claims
 execute as @a at @s run scoreboard players add @s claims 100
 
-# Reset Timer:
+### Reset Timer:
 schedule function protection:timer/config 3600s
