@@ -1,5 +1,6 @@
 # Server Operator Commands:
-* **Coming soon** - Force removes claim from user.
+* **/function protection:admin/ignore_claims** - Ignores one singular claim and resets when player leaves claim.
+* **/function protection:admin/force_remove** - Removes all armorstands in claim radius of 30 blocks.
 
 ## Add Claim Integers to player:
 * /scoreboard players add **username** claims **100**
