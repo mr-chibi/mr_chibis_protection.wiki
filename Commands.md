@@ -8,10 +8,6 @@
 #
 * **Holding Item:** - Whilist holding "minecraft:golden_shovel", it will show you how many claims you got in chat.
 
-## Server Operator Commands:
-* **/function protection:admin/force_remove** - Force removes Claim
-* **/function protection:admin/ignore_claims** - Ignores claims and bypasses for one claim!
-
 ## User Commands:
 * **/trigger claim** - Claims an area 10 x 10
 * **/trigger claim_remove** - Removes claim
