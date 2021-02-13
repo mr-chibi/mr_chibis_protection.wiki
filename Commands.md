@@ -5,7 +5,7 @@
 ## Add Claim Integers to player:
 * /scoreboard players add **username** claims **100**
 
-#
+## Player Holding Specific Tools
 * **Holding Item:** - Whilist holding "minecraft:golden_shovel", it will show you how many claims you got in chat.
 
 ## User Commands:
