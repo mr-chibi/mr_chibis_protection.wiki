@@ -5,6 +5,8 @@
 <ul>
   <li>Protection from others</li>
   <li>Gain more claims to each hour to expand base</li>
+  <li>Base Protection from creeper explosions</li>
+  <li>Chest, Furnace, and More Protection from users.</li>
 </ul>
 
 <h2>How it was written in:</h2>
