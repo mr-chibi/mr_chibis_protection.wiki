@@ -7,6 +7,7 @@
 
 ## Player Holding Specific Tools
 * **Holding Item:** - Whilist holding "minecraft:wooden_shovel", it will show you how many claims you got in chat.
+* **Holding Item:** - Whilist holding "minecraft:stick", it will show your claim particles.
 
 ## User Commands:
 * **/trigger claim** - Claims an area 10 x 10
