@@ -9,6 +9,9 @@
 * **Holding Item:** - Whilist holding "minecraft:wooden_shovel", it will show you how many claims you got in chat.
 * **Holding Item:** - Whilist holding "minecraft:stick", it will show your claim particles.
 
+## OP Commands:
+* **/team join claims_admin @s** - Allows to Ignore claims & add/remove infinite claims admin makes.
+
 ## User Commands:
 * **/trigger claim** - Claims an area 10 x 10
 * **/trigger claim_remove** - Removes claim
